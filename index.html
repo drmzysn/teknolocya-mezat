@@ -1,0 +1,2016 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>TEKNOLOCYAİLESİ — Canlı Mezat & Stok</title>
+  <meta name="theme-color" content="#072b21" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="TEKNOLOCYA" />
+  <meta name="application-name" content="TEKNOLOCYA" />
+  <!-- Özel Ana Ekran ve Tarayıcı Simgeleri (iOS & Android için birebir turuncu-yeşil-kahve gradyanlı logo) -->
+  <link id="appleTouchIcon" rel="apple-touch-icon" sizes="180x180" href="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3CradialGradient id='tl' cx='10%25' cy='10%25' r='70%25'%3E%3Cstop offset='0%25' stop-color='%23c2550d'/%3E%3Cstop offset='100%25' stop-color='%23c2550d' stop-opacity='0'/%3E%3C/radialGradient%3E%3CradialGradient id='tr' cx='92%25' cy='12%25' r='72%25'%3E%3Cstop offset='0%25' stop-color='%230d6e47'/%3E%3Cstop offset='100%25' stop-color='%230d6e47' stop-opacity='0'/%3E%3C/radialGradient%3E%3CradialGradient id='bl' cx='12%25' cy='92%25' r='72%25'%3E%3Cstop offset='0%25' stop-color='%230d6e47'/%3E%3Cstop offset='100%25' stop-color='%230d6e47' stop-opacity='0'/%3E%3C/radialGradient%3E%3CradialGradient id='br' cx='92%25' cy='92%25' r='72%25'%3E%3Cstop offset='0%25' stop-color='%234a2a14'/%3E%3Cstop offset='100%25' stop-color='%234a2a14' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='180' height='180' fill='%23253322'/%3E%3Crect width='180' height='180' fill='url(%23tl)'/%3E%3Crect width='180' height='180' fill='url(%23tr)'/%3E%3Crect width='180' height='180' fill='url(%23bl)'/%3E%3Crect width='180' height='180' fill='url(%23br)'/%3E%3Cg transform='translate(28,28) scale(1.03)'%3E%3Cpath d='M 32 22 L 106 22 L 97 39 Q 94 43 87 43 L 68 43 L 49 92 Q 46 98 38 98 L 22 98 L 41 43 L 22 43 Q 15 43 18 37 L 23 28 Q 26 22 32 22 Z' fill='%23FFFFFF'/%3E%3Cpath d='M 73 72 L 91 72 Q 95 72 93 77 L 85 93 Q 82 98 76 98 L 62 98 Q 58 98 60 93 L 67 77 Q 69 72 73 72 Z' fill='%2322C55E'/%3E%3C/g%3E%3C/svg%3E" />
+  <link id="faviconIcon" rel="icon" type="image/svg+xml" href="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3CradialGradient id='tl' cx='10%25' cy='10%25' r='70%25'%3E%3Cstop offset='0%25' stop-color='%23c2550d'/%3E%3Cstop offset='100%25' stop-color='%23c2550d' stop-opacity='0'/%3E%3C/radialGradient%3E%3CradialGradient id='tr' cx='92%25' cy='12%25' r='72%25'%3E%3Cstop offset='0%25' stop-color='%230d6e47'/%3E%3Cstop offset='100%25' stop-color='%230d6e47' stop-opacity='0'/%3E%3C/radialGradient%3E%3CradialGradient id='bl' cx='12%25' cy='92%25' r='72%25'%3E%3Cstop offset='0%25' stop-color='%230d6e47'/%3E%3Cstop offset='100%25' stop-color='%230d6e47' stop-opacity='0'/%3E%3C/radialGradient%3E%3CradialGradient id='br' cx='92%25' cy='92%25' r='72%25'%3E%3Cstop offset='0%25' stop-color='%234a2a14'/%3E%3Cstop offset='100%25' stop-color='%234a2a14' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='180' height='180' fill='%23253322'/%3E%3Crect width='180' height='180' fill='url(%23tl)'/%3E%3Crect width='180' height='180' fill='url(%23tr)'/%3E%3Crect width='180' height='180' fill='url(%23bl)'/%3E%3Crect width='180' height='180' fill='url(%23br)'/%3E%3Cg transform='translate(28,28) scale(1.03)'%3E%3Cpath d='M 32 22 L 106 22 L 97 39 Q 94 43 87 43 L 68 43 L 49 92 Q 46 98 38 98 L 22 98 L 41 43 L 22 43 Q 15 43 18 37 L 23 28 Q 26 22 32 22 Z' fill='%23FFFFFF'/%3E%3Cpath d='M 73 72 L 91 72 Q 95 72 93 77 L 85 93 Q 82 98 76 98 L 62 98 Q 58 98 60 93 L 67 77 Q 69 72 73 72 Z' fill='%2322C55E'/%3E%3C/g%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-storage-compat.js"></script>
+  <style>
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      max-width: 100vw;
+      overflow-x: hidden;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(155deg, #051812 0%, #093a2b 48%, #472811 100%);
+      background-attachment: fixed;
+      min-height: 100vh;
+      color: #0f172a;
+    }
+    .brand-font {
+      font-family: 'Orbitron', sans-serif;
+      letter-spacing: 0.06em;
+    }
+    .brand-gradient {
+      background: linear-gradient(135deg, #c2550d 0%, #0d6e47 52%, #4a2a14 100%);
+    }
+    .hidden {
+      display: none !important;
+    }
+    .btn-tap {
+      transition: transform 0.12s ease, filter 0.12s ease, box-shadow 0.12s ease;
+    }
+    .btn-tap:active:not(:disabled) {
+      transform: scale(0.95);
+      filter: brightness(0.86);
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.25);
+    }
+    .media-slide {
+      flex: 0 0 100%;
+      scroll-snap-align: center;
+      position: relative;
+      background: #0f172a;
+      border-radius: 0.75rem;
+      overflow: hidden;
+      height: 260px;
+    }
+    .media-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 15;
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.72);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .media-nav-btn:hover {
+      background: rgba(15, 23, 42, 0.92);
+      transform: translateY(-50%) scale(1.06);
+    }
+    .media-nav-prev { left: 8px; }
+    .media-nav-next { right: 8px; }
+    .media-zoom-btn {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      z-index: 15;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.78);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      font-size: 11px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .media-zoom-btn:hover {
+      background: rgba(15, 23, 42, 0.95);
+    }
+    .lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background: rgba(2, 6, 23, 0.96);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: calc(env(safe-area-inset-top, 0px) + 16px) 16px calc(env(safe-area-inset-bottom, 0px) + 16px);
+    }
+    .safe-header {
+      padding-top: env(safe-area-inset-top, 0px);
+    }
+    .toast {
+      position: fixed;
+      top: calc(env(safe-area-inset-top, 0px) + 1rem);
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 9999;
+      background: #0f172a;
+      color: #fff;
+      padding: 0.75rem 1.25rem;
+      border-radius: 0.85rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+      max-width: 92vw;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .order-confirm-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 99998;
+      background: rgba(2, 6, 23, 0.72);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .ptr-indicator {
+      position: fixed;
+      top: calc(env(safe-area-inset-top, 0px) + 10px);
+      left: 50%;
+      transform: translateX(-50%) translateY(-80px);
+      z-index: 9999;
+      background: #ffffff;
+      color: #065f46;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      border: 1px solid #a7f3d0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .ptr-indicator.visible {
+      opacity: 1;
+    }
+    .ptr-indicator.refreshing .ptr-icon {
+      display: inline-block;
+      animation: ptrSpin 0.8s linear infinite;
+    }
+    @keyframes ptrSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Yukarıdan Aşağıya Kaydırıp Yenileme (Pull-to-Refresh) Göstergesi -->
+  <div id="ptrIndicator" class="ptr-indicator">
+    <span class="ptr-icon">↻</span>
+    <span id="ptrText">Yenilemek için bırakın</span>
+  </div>
+
+  <!-- Bildirim Kutusu -->
+  <div id="toastBox" class="toast hidden"></div>
+
+  <!-- Sipariş Alındı ve Ödeme Süresi Modalı -->
+  <div id="orderConfirmModal" class="order-confirm-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="w-full max-w-sm bg-white rounded-3xl shadow-2xl p-5 text-center space-y-3 border border-emerald-200">
+      <div class="w-14 h-14 mx-auto rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-3xl font-black">
+        ✓
+      </div>
+      <h3 class="text-lg font-extrabold text-slate-900">Siparişiniz Alınmıştır!</h3>
+      <p id="orderConfirmDetails" class="text-sm text-slate-700 font-semibold leading-relaxed"></p>
+      <div id="orderConfirmDurationText" class="p-3 rounded-2xl bg-amber-50 border border-amber-200 text-xs text-amber-900 leading-relaxed font-semibold"></div>
+      <button type="button" onclick="closeOrderConfirmModal()" class="btn-tap w-full py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-sm shadow">
+        Anladım
+      </button>
+    </div>
+  </div>
+
+  <!-- Tam Ekran HD Medya Görüntüleyici (Fotoğraf & Video) -->
+  <div id="mediaLightbox" class="lightbox-backdrop hidden" role="dialog" aria-modal="true" aria-label="Tam Ekran Medya">
+    <div class="w-full max-w-4xl flex items-center justify-between text-white mb-3 gap-2">
+      <div id="lightboxCounter" class="text-xs sm:text-sm font-bold px-3 py-1.5 rounded-full bg-white/15 border border-white/20">
+        1 / 1
+      </div>
+      <button type="button" onclick="closeMediaLightbox()" class="btn-tap px-4 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs sm:text-sm font-extrabold border border-white/25">
+        ✕ Kapat
+      </button>
+    </div>
+    <div class="relative w-full max-w-4xl flex-1 flex items-center justify-center overflow-hidden rounded-2xl bg-black/60 border border-white/10">
+      <button type="button" id="lightboxPrevBtn" onclick="stepLightbox(-1)" aria-label="Önceki Medya" class="media-nav-btn media-nav-prev">‹</button>
+      <div id="lightboxStage" class="w-full h-full flex items-center justify-center p-2"></div>
+      <button type="button" id="lightboxNextBtn" onclick="stepLightbox(1)" aria-label="Sonraki Medya" class="media-nav-btn media-nav-next">›</button>
+    </div>
+  </div>
+
+  <!-- GİRİŞ EKRANI -->
+  <div id="loginScreen" class="flex-1 flex items-center justify-center p-4">
+    <div class="w-full max-w-md bg-white rounded-3xl shadow-2xl overflow-hidden border border-white/20">
+      <div class="brand-gradient p-6 text-center text-white">
+        <div class="w-20 h-20 mx-auto rounded-2xl shadow-lg flex items-center justify-center bg-black/20 backdrop-blur-sm border border-white/25 mb-3">
+          <svg viewBox="0 0 120 120" class="w-14 h-14" aria-hidden="true">
+            <path d="M 32 22 L 106 22 L 97 39 Q 94 43 87 43 L 68 43 L 49 92 Q 46 98 38 98 L 22 98 L 41 43 L 22 43 Q 15 43 18 37 L 23 28 Q 26 22 32 22 Z" fill="#FFFFFF" />
+            <path d="M 73 72 L 91 72 Q 95 72 93 77 L 85 93 Q 82 98 76 98 L 62 98 Q 58 98 60 93 L 67 77 Q 69 72 73 72 Z" fill="#22C55E" />
+          </svg>
+        </div>
+        <div class="w-full flex justify-center items-center px-1" aria-label="TEKNOLOCYAİLESİ">
+          <svg viewBox="0 0 580 56" class="w-full max-w-[330px] h-auto drop-shadow" xmlns="http://www.w3.org/2000/svg" role="img">
+            <path d="M8 14 H36 V19.5 H24.8 V44 H19.2 V19.5 H8 Z" fill="#FFFFFF"/>
+            <rect x="46" y="14" width="26" height="5.2" rx="1" fill="#FFFFFF"/>
+            <rect x="46" y="26.4" width="26" height="5.2" rx="1" fill="#00C875"/>
+            <rect x="46" y="38.8" width="26" height="5.2" rx="1" fill="#FFFFFF"/>
+            <path d="M84 14 H89.6 V26.8 L104.5 14 H112 L96.2 28.2 L113 44 H105.2 L89.6 29.8 V44 H84 Z" fill="#FFFFFF"/>
+            <path d="M124 14 H130.5 L147.4 35.8 V14 H153 V44 H146.5 L129.6 22.2 V44 H124 Z" fill="#FFFFFF"/>
+            <path d="M172 14 H191 Q197 14 197 20 V26 H191.5 V20.8 Q191.5 19.2 189.8 19.2 H173.2 Q171.5 19.2 171.5 20.8 V26 H166 V20 Q166 14 172 14 Z M166 32 H171.5 V37.2 Q171.5 38.8 173.2 38.8 H189.8 Q191.5 38.8 191.5 37.2 V32 H197 V38 Q197 44 191 44 H172 Q166 44 166 38 Z" fill="#FFFFFF"/>
+            <path d="M210 14 H215.6 V38.5 H235 V44 H210 Z" fill="#FFFFFF"/>
+            <rect x="247" y="16.6" width="27" height="24.8" rx="6" fill="none" stroke="#FFFFFF" stroke-width="5.2"/>
+            <path d="M312 19.2 H295.5 Q292 19.2 292 22.8 V35.2 Q292 38.8 295.5 38.8 H312 V44 H294.5 Q286.4 44 286.4 36 V22 Q286.4 14 294.5 14 H312 Z" fill="#FFFFFF"/>
+            <path d="M323 14 H329.5 L339 27.5 L348.5 14 H355 L341.8 32.5 V44 H336.2 V32.5 Z" fill="#FFFFFF"/>
+            <path d="M362 44 L375.5 14 H381.5 L395 44 H389 L378.5 20.5 L368 44 Z" fill="#FFFFFF"/>
+            <circle cx="378.5" cy="37.2" r="3.4" fill="#00C875"/>
+            <circle cx="409.3" cy="8.2" r="3.2" fill="#FFFFFF"/>
+            <rect x="406.5" y="14" width="5.6" height="30" rx="0.8" fill="#FFFFFF"/>
+            <path d="M425 14 H430.6 V38.5 H450 V44 H425 Z" fill="#FFFFFF"/>
+            <rect x="461" y="14" width="26" height="5.2" rx="1" fill="#FFFFFF"/>
+            <rect x="461" y="26.4" width="26" height="5.2" rx="1" fill="#FFFFFF"/>
+            <rect x="461" y="38.8" width="26" height="5.2" rx="1" fill="#FFFFFF"/>
+            <path d="M524 19.2 H507.5 Q504.5 19.2 504.5 22 Q504.5 24.8 507.5 24.8 H518.5 Q526.5 24.8 526.5 34.4 Q526.5 44 518.5 44 H499 V38.8 H517.8 Q521 38.8 521 34.4 Q521 30 517.8 30 H506.8 Q499 30 499 22 Q499 14 506.8 14 H524 Z" fill="#FFFFFF"/>
+            <circle cx="543.3" cy="8.2" r="3.2" fill="#FFFFFF"/>
+            <rect x="540.5" y="14" width="5.6" height="30" rx="0.8" fill="#FFFFFF"/>
+          </svg>
+        </div>
+        <p class="text-xs sm:text-sm text-white/90 mt-1.5 font-medium">Canlı Mezat & Stok Uygulaması</p>
+      </div>
+
+      <div class="p-5 sm:p-6 space-y-4">
+        <div class="grid grid-cols-2 bg-slate-100 p-1 rounded-xl">
+          <button type="button" id="tabCustomer" onclick="switchLoginTab('customer')" class="btn-tap py-2.5 text-sm font-bold rounded-lg bg-white text-emerald-700 shadow-sm transition">
+            Müşteri Girişi
+          </button>
+          <button type="button" id="tabAdmin" onclick="switchLoginTab('admin')" class="btn-tap py-2.5 text-sm font-bold rounded-lg text-slate-600 transition">
+            Yönetici Girişi
+          </button>
+        </div>
+
+        <form id="customerLoginForm" onsubmit="handleCustomerLogin(event)" class="space-y-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-600 uppercase tracking-wide mb-1.5">Telefon Numarası</label>
+            <input type="tel" name="phone" required maxlength="13" inputmode="numeric" placeholder="532 000 00 00" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-600 text-base" />
+            <p class="text-[11px] text-slate-500 mt-1">Başında 0 olmadan 10 hane olarak girin (Örn: 532 000 00 00).</p>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-600 uppercase tracking-wide mb-1.5">4 Haneli PIN</label>
+            <input type="password" name="pin" required maxlength="4" inputmode="numeric" pattern="[0-9]{4}" placeholder="••••" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-600 text-base tracking-widest" />
+            <p class="text-[11px] text-slate-500 mt-1">İlk girişte belirlediğiniz 4 haneli PIN sabitlenir.</p>
+          </div>
+          <label class="flex items-start gap-2.5 text-xs text-slate-600 cursor-pointer">
+            <input type="checkbox" name="remember" class="mt-0.5 rounded border-slate-300 text-emerald-600 focus:ring-emerald-600" />
+            <span>Bu cihazı hatırla (işaretlenmezse çıkışta tekrar PIN sorulur)</span>
+          </label>
+
+          <div id="pinResetNoticeBox" class="hidden p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 space-y-2">
+            <div id="pinResetNoticeText" class="font-semibold leading-relaxed">
+              Hatalı PIN! Yöneticiden şifrenizi sıfırlama uyarısı gönderildi.
+            </div>
+            <button type="button" id="requestPinResetBtn" onclick="requestPinResetFromLogin()" class="btn-tap w-full py-2 px-3 rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs transition">
+              🔄 Yöneticiden PIN Sıfırlama İsteği Gönder
+            </button>
+          </div>
+
+          <button type="submit" class="btn-tap w-full py-3.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm shadow-lg transition">
+            Giriş Yap
+          </button>
+        </form>
+
+        <form id="adminLoginForm" onsubmit="handleAdminLogin(event)" class="space-y-4 hidden">
+          <div>
+            <label class="block text-xs font-bold text-slate-600 uppercase tracking-wide mb-1.5">Yönetici Şifresi</label>
+            <input type="password" name="password" required placeholder="••••••••" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-amber-600 text-base" />
+          </div>
+          <label class="flex items-start gap-2.5 text-xs text-slate-600 cursor-pointer">
+            <input type="checkbox" name="remember" class="mt-0.5 rounded border-slate-300 text-amber-600 focus:ring-amber-600" />
+            <span>Bu cihazı hatırla</span>
+          </label>
+          <button type="submit" class="btn-tap w-full py-3.5 rounded-xl brand-gradient text-white font-bold text-sm shadow-lg transition">
+            Yönetici Paneline Gir
+          </button>
+        </form>
+
+        <div id="loginAddressCard" class="mt-4 pt-4 border-t border-slate-100 text-xs text-slate-600 space-y-2 text-center">
+          <div class="font-bold text-slate-800 text-sm">📍 Teslimat Yerimiz / Adresimiz & İletişim</div>
+          <p class="leading-relaxed">
+            Süleymanbey Mah. Kıbrıs Sok. No: 10/I<br />
+            Koçal Pasajı (Kubbeli Camii Karşısı)<br />
+            <strong>Yalova / MERKEZ</strong>
+          </p>
+          <div class="grid grid-cols-2 gap-2 pt-1">
+            <a href="tel:05315057556" class="btn-tap flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-emerald-50 text-emerald-800 font-bold border border-emerald-200">
+              📞 0531 505 7556
+            </a>
+            <a href="https://maps.google.com/?q=40.657566,29.272753" target="_blank" rel="noopener noreferrer" class="btn-tap flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-orange-50 text-orange-800 font-bold border border-orange-200">
+              🗺️ Yol Tarifi Al
+            </a>
+          </div>
+          <a href="https://wa.me/905315057556?text=Merhaba%2C%20TEKNOLOCYA%C4%B0LES%C4%B0%20uygulamas%C4%B1%20%C3%BCzerinden%20%C3%B6neri%2F%C5%9Fikayet%20veya%20destek%20i%C3%A7in%20yaz%C4%B1yorum." target="_blank" rel="noopener noreferrer" class="btn-tap flex items-center justify-center gap-2 w-full py-2.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#1fb858] text-white font-bold text-xs shadow transition">
+            💬 WhatsApp'tan Yöneticiye Yaz (Öneri / Şikayet)
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ANA UYGULAMA EKRANI -->
+  <div id="appScreen" class="hidden flex-1 flex flex-col w-full max-w-full overflow-x-hidden">
+    <header class="sticky top-0 z-40 brand-gradient safe-header text-white shadow-lg w-full">
+      <div class="max-w-3xl mx-auto px-3 py-2.5 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-10 h-10 shrink-0 rounded-xl bg-black/25 border border-white/30 flex items-center justify-center">
+            <svg viewBox="0 0 120 120" class="w-7 h-7" aria-hidden="true">
+              <path d="M 32 22 L 106 22 L 97 39 Q 94 43 87 43 L 68 43 L 49 92 Q 46 98 38 98 L 22 98 L 41 43 L 22 43 Q 15 43 18 37 L 23 28 Q 26 22 32 22 Z" fill="#FFFFFF" />
+              <path d="M 73 72 L 91 72 Q 95 72 93 77 L 85 93 Q 82 98 76 98 L 62 98 Q 58 98 60 93 L 67 77 Q 69 72 73 72 Z" fill="#22C55E" />
+            </svg>
+          </div>
+          <div class="min-w-0 flex flex-col justify-center">
+            <svg viewBox="0 0 580 56" class="h-4 sm:h-[18px] w-auto max-w-[185px] sm:max-w-[215px]" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TEKNOLOCYAİLESİ">
+              <path d="M8 14 H36 V19.5 H24.8 V44 H19.2 V19.5 H8 Z" fill="#FFFFFF"/>
+              <rect x="46" y="14" width="26" height="5.2" rx="1" fill="#FFFFFF"/>
+              <rect x="46" y="26.4" width="26" height="5.2" rx="1" fill="#00C875"/>
+              <rect x="46" y="38.8" width="26" height="5.2" rx="1" fill="#FFFFFF"/>
+              <path d="M84 14 H89.6 V26.8 L104.5 14 H112 L96.2 28.2 L113 44 H105.2 L89.6 29.8 V44 H84 Z" fill="#FFFFFF"/>
+              <path d="M124 14 H130.5 L147.4 35.8 V14 H153 V44 H146.5 L129.6 22.2 V44 H124 Z" fill="#FFFFFF"/>
+              <path d="M172 14 H191 Q197 14 197 20 V26 H191.5 V20.8 Q191.5 19.2 189.8 19.2 H173.2 Q171.5 19.2 171.5 20.8 V26 H166 V20 Q166 14 172 14 Z M166 32 H171.5 V37.2 Q171.5 38.8 173.2 38.8 H189.8 Q191.5 38.8 191.5 37.2 V32 H197 V38 Q197 44 191 44 H172 Q166 44 166 38 Z" fill="#FFFFFF"/>
+              <path d="M210 14 H215.6 V38.5 H235 V44 H210 Z" fill="#FFFFFF"/>
+              <rect x="247" y="16.6" width="27" height="24.8" rx="6" fill="none" stroke="#FFFFFF" stroke-width="5.2"/>
+              <path d="M312 19.2 H295.5 Q292 19.2 292 22.8 V35.2 Q292 38.8 295.5 38.8 H312 V44 H294.5 Q286.4 44 286.4 36 V22 Q286.4 14 294.5 14 H312 Z" fill="#FFFFFF"/>
+              <path d="M323 14 H329.5 L339 27.5 L348.5 14 H355 L341.8 32.5 V44 H336.2 V32.5 Z" fill="#FFFFFF"/>
+              <path d="M362 44 L375.5 14 H381.5 L395 44 H389 L378.5 20.5 L368 44 Z" fill="#FFFFFF"/>
+              <circle cx="378.5" cy="37.2" r="3.4" fill="#00C875"/>
+              <circle cx="409.3" cy="8.2" r="3.2" fill="#FFFFFF"/>
+              <rect x="406.5" y="14" width="5.6" height="30" rx="0.8" fill="#FFFFFF"/>
+              <path d="M425 14 H430.6 V38.5 H450 V44 H425 Z" fill="#FFFFFF"/>
+              <rect x="461" y="14" width="26" height="5.2" rx="1" fill="#FFFFFF"/>
+              <rect x="461" y="26.4" width="26" height="5.2" rx="1" fill="#FFFFFF"/>
+              <rect x="461" y="38.8" width="26" height="5.2" rx="1" fill="#FFFFFF"/>
+              <path d="M524 19.2 H507.5 Q504.5 19.2 504.5 22 Q504.5 24.8 507.5 24.8 H518.5 Q526.5 24.8 526.5 34.4 Q526.5 44 518.5 44 H499 V38.8 H517.8 Q521 38.8 521 34.4 Q521 30 517.8 30 H506.8 Q499 30 499 22 Q499 14 506.8 14 H524 Z" fill="#FFFFFF"/>
+              <circle cx="543.3" cy="8.2" r="3.2" fill="#FFFFFF"/>
+              <rect x="540.5" y="14" width="5.6" height="30" rx="0.8" fill="#FFFFFF"/>
+            </svg>
+            <div id="userBadge" class="text-[11px] text-white/90 truncate mt-0.5">Yükleniyor...</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button id="toggleViewBtn" onclick="toggleAdminView()" class="btn-tap hidden px-2.5 py-1.5 rounded-lg bg-white/20 hover:bg-white/30 text-xs font-bold border border-white/25">
+            Vitrin
+          </button>
+          <button onclick="logout()" class="btn-tap px-2.5 py-1.5 rounded-lg bg-black/25 hover:bg-black/40 text-xs font-bold border border-white/20">
+            Çıkış
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-3xl mx-auto p-3 sm:p-4 space-y-4">
+
+      <!-- YÖNETİCİ PANELİ -->
+      <section id="adminPanel" class="hidden space-y-4">
+        <div class="bg-white rounded-2xl shadow-lg p-4 sm:p-5 space-y-3 border border-emerald-100">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="text-base font-extrabold text-slate-900">🕒 Mezat Saat Ayarları</h2>
+            <span id="adminAuctionStatusBadge" class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700">Süresiz Açık</span>
+          </div>
+          <p class="text-[11px] text-slate-600 leading-relaxed">
+            <strong>Nakit / IBAN:</strong> Mezat bitiminden <strong>+30 dakika</strong> sonra dolar. <strong>Kredi Kartı:</strong> Dükkandan çekim ve teslim alma için <strong>4 gün</strong> süre tanınır.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1">Başlangıç Zamanı</label>
+              <input type="datetime-local" id="auctionStartInput" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1">Bitiş Zamanı</label>
+              <input type="datetime-local" id="auctionEndInput" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-amber-600" />
+            </div>
+          </div>
+          <div class="flex items-center gap-2 pt-1">
+            <button type="button" onclick="saveAuctionSchedule()" class="btn-tap flex-1 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs shadow">
+              Saatleri Kaydet
+            </button>
+            <button type="button" onclick="clearAuctionSchedule()" class="btn-tap py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs">
+              Süresiz Yap
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-lg p-4 sm:p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <h2 class="text-base font-extrabold text-slate-900">Yeni Ürün Ekle</h2>
+            <span id="cloudStatusBadge" class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800">Bulut Aktif</span>
+          </div>
+
+          <form id="addProductForm" onsubmit="handleAddProduct(event)" class="space-y-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1">Ürün Adı</label>
+              <input type="text" name="name" required placeholder="Örn: Kablosuz Bluetooth Hoparlör" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5">
+              <div>
+                <label class="block text-xs font-bold text-emerald-700 mb-1">💵 Nakit / IBAN (₺)</label>
+                <input type="number" name="cashPrice" required min="1" placeholder="500" class="w-full px-3.5 py-2.5 rounded-xl border border-emerald-200 bg-emerald-50/40 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-amber-700 mb-1">💳 Kredi Kartı (₺)</label>
+                <input type="number" name="cardPrice" required min="1" placeholder="550" class="w-full px-3.5 py-2.5 rounded-xl border border-amber-200 bg-amber-50/40 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-amber-600" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1">Stok Adedi</label>
+              <input type="number" name="stock" required min="1" value="1" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1">Açıklama</label>
+              <textarea name="description" rows="2" placeholder="Ürün detayları, durum, garanti vb." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"></textarea>
+            </div>
+
+            <div class="p-3.5 rounded-xl border-2 border-dashed border-emerald-300 bg-emerald-50/60 space-y-2">
+              <div class="text-xs font-extrabold text-emerald-900">Fotoğraf ve Video Seç (HD · Tek seferde sınırsız çoklu seçim)</div>
+              <input type="file" id="multiMediaInput" multiple accept="image/*,video/*" onchange="handleMultiMediaSelect(event)" class="block w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-emerald-700 file:text-white hover:file:bg-emerald-800" />
+              <p class="text-[11px] text-slate-600">Arşivden istediğin kadar foto ve videoyu aynı anda seç; doğrudan <strong>Cloudinary</strong> bulutuna ücretsiz ve HD kalitede yüklenir.</p>
+            </div>
+
+            <div id="mediaPreviewBox" class="hidden space-y-2">
+              <div class="flex items-center justify-between text-xs">
+                <span id="mediaPreviewCount" class="font-bold text-slate-700"></span>
+                <button type="button" onclick="clearMediaDraft()" class="font-bold text-rose-600">Tümünü Temizle</button>
+              </div>
+              <div id="mediaPreviewList" class="grid grid-cols-3 sm:grid-cols-4 gap-2"></div>
+            </div>
+
+            <button type="submit" id="addProductBtn" class="btn-tap w-full py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm shadow-md transition">
+              Ürünü Yayına Al
+            </button>
+          </form>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-lg p-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm font-extrabold text-slate-900">PIN Sıfırlama İstekleri</h3>
+            <span id="pinResetCountBadge" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">0</span>
+          </div>
+          <div id="adminPinResetList" class="space-y-2"></div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-lg p-4 space-y-3">
+          <h3 class="text-sm font-extrabold text-slate-900">Yayındaki Ürünler</h3>
+          <div id="adminProductList" class="space-y-2"></div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-lg p-4 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-sm font-extrabold text-slate-900">Gelen Siparişler (Ödeme Takibi)</h3>
+            <button type="button" id="enableAlertsBtn" onclick="enableAdminAlerts()" class="btn-tap px-2.5 py-1 rounded-lg bg-emerald-100 hover:bg-emerald-200 text-emerald-800 text-[11px] font-bold">
+              🔔 Sesli Bildirimi Aç
+            </button>
+          </div>
+          <div id="adminOrderList" class="space-y-2"></div>
+        </div>
+      </section>
+
+      <!-- MÜŞTERİ VİTRİNİ -->
+      <section id="storePanel" class="space-y-4">
+        <div id="customerCardBanner" class="hidden rounded-2xl p-3.5 text-xs sm:text-sm font-bold shadow"></div>
+        <div id="auctionStatusBanner" class="hidden rounded-2xl p-3.5 text-xs sm:text-sm font-bold shadow text-center"></div>
+
+        <div class="bg-white rounded-2xl shadow-md px-4 py-3 flex items-center justify-between">
+          <h2 class="text-sm sm:text-base font-extrabold text-slate-900">Canlı Mezat Ürünleri</h2>
+          <span id="totalOrderBadge" class="text-xs font-bold text-amber-700 bg-amber-50 px-2.5 py-1 rounded-full border border-amber-200">Toplam Sipariş: 0</span>
+        </div>
+
+        <div id="productGrid" class="space-y-4"></div>
+
+        <!-- Müşteri Alışveriş ve Toplam Tutar Özeti -->
+        <div id="customerSummaryCard" class="hidden bg-white rounded-2xl shadow-lg p-4 sm:p-5 space-y-3 border-2 border-emerald-200"></div>
+
+        <div id="storeAddressCard" class="bg-white rounded-2xl shadow-lg p-4 sm:p-5 space-y-3 text-center">
+          <div class="font-extrabold text-slate-900 text-sm">📍 Teslimat Yerimiz / Adresimiz ve İletişim Bilgilerimiz</div>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Süleymanbey Mah. Kıbrıs Sok. No: 10/I<br />
+            Koçal Pasajı (Kubbeli Camii Karşısı)<br />
+            <strong>Yalova / MERKEZ</strong>
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <a href="tel:05315057556" class="btn-tap flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-emerald-700 text-white font-bold text-sm shadow">
+              📞 0531 505 7556
+            </a>
+            <a href="https://maps.google.com/?q=40.657566,29.272753" target="_blank" rel="noopener noreferrer" class="btn-tap flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-orange-600 text-white font-bold text-sm shadow">
+              🗺️ Konum / Yol Tarifi Al
+            </a>
+          </div>
+          <a href="https://wa.me/905315057556?text=Merhaba%2C%20TEKNOLOCYA%C4%B0LES%C4%B0%20uygulamas%C4%B1%20%C3%BCzerinden%20%C3%B6neri%2F%C5%9Fikayet%20veya%20destek%20i%C3%A7in%20yaz%C4%B1yorum." target="_blank" rel="noopener noreferrer" class="btn-tap flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#1fb858] text-white font-bold text-sm shadow transition">
+            💬 WhatsApp'tan Yöneticiye Yaz (Öneri / Şikayet)
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const firebaseConfig = {
+      apiKey: "AIzaSyBfcWsT8lX4JcEMsqR_RuSDNCXJFTSdfTM",
+      authDomain: "teknolocya-mezat.firebaseapp.com",
+      projectId: "teknolocya-mezat",
+      storageBucket: "teknolocya-mezat.firebasestorage.app",
+      messagingSenderId: "636313808569",
+      appId: "1:636313808569:web:9d6748ff9dcd3fa494f568"
+    };
+
+    firebase.initializeApp(firebaseConfig);
+    const db = firebase.firestore();
+    const storage = firebase.storage();
+
+    const SESSION_KEY = 'teknolocya_session_v2';
+    const ADMIN_PASS = 'Migi202677.';
+    const APP_DOC_REF = db.collection('app').doc('state');
+    const PAYMENT_TIMEOUT_MS = 30 * 60 * 1000;
+    const CARD_PICKUP_TIMEOUT_MS = 4 * 24 * 60 * 60 * 1000;
+
+    const CLOUDINARY_CLOUD_NAME = 'spjomnbo';
+    const CLOUDINARY_UPLOAD_PRESET = 'teknolocya';
+
+    function defaultState() {
+      return {
+        products: [],
+        orders: [],
+        pins: {},
+        customerCodes: {},
+        customerCards: {},
+        pinResetRequests: [],
+        auctionSchedule: {
+          startMs: 0,
+          endMs: 0
+        },
+        nextOrderNum: 1001
+      };
+    }
+
+    async function loadState() {
+      try {
+        const doc = await APP_DOC_REF.get();
+        if (doc.exists) {
+          return { ...defaultState(), ...doc.data() };
+        }
+      } catch (e) {
+        console.warn('Firestore load error:', e);
+      }
+      return defaultState();
+    }
+
+    async function saveState() {
+      try {
+        await APP_DOC_REF.set(state, { merge: true });
+        return true;
+      } catch (e) {
+        console.warn('Firestore save error:', e);
+        showToast('Bağlantı hatası! Değişiklik kaydedilemedi.');
+        return false;
+      }
+    }
+
+    function toDatetimeLocalValue(ms) {
+      if (!ms || Number(ms) <= 0) return '';
+      const d = new Date(Number(ms));
+      const pad = (n) => String(n).padStart(2, '0');
+      return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
+    }
+
+    function getAuctionPhase() {
+      const sched = state.auctionSchedule || {};
+      const startMs = Number(sched.startMs || 0);
+      const endMs = Number(sched.endMs || 0);
+      const now = Date.now();
+      if (startMs > 0 && now < startMs) return 'before';
+      if (endMs > 0 && now >= endMs) return 'ended';
+      return 'live';
+    }
+
+    async function saveAuctionSchedule() {
+      playClickSound();
+      if (session?.role !== 'admin') return;
+      const startVal = document.getElementById('auctionStartInput')?.value || '';
+      const endVal = document.getElementById('auctionEndInput')?.value || '';
+      const startMs = startVal ? new Date(startVal).getTime() : 0;
+      const endMs = endVal ? new Date(endVal).getTime() : 0;
+
+      if (startMs && endMs && endMs <= startMs) {
+        showToast('Bitiş saati başlangıç saatinden sonra olmalıdır.');
+        return;
+      }
+
+      state.auctionSchedule = { startMs, endMs };
+      const ok = await saveState();
+      if (ok) {
+        renderAll();
+        showToast('Mezat saatleri kaydedildi!');
+      }
+    }
+
+    async function clearAuctionSchedule() {
+      playClickSound();
+      if (session?.role !== 'admin') return;
+      state.auctionSchedule = { startMs: 0, endMs: 0 };
+      const ok = await saveState();
+      if (ok) {
+        renderAll();
+        showToast('Mezat süresiz açık konuma alındı.');
+      }
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const box = document.getElementById('toastBox');
+      if (!box) return;
+      box.textContent = msg;
+      box.classList.remove('hidden');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        box.classList.add('hidden');
+      }, 3200);
+    }
+
+    function playClickSound() {
+      try {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+        if (!audioCtx) audioCtx = new AudioContextClass();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(520, now);
+        gain.gain.setValueAtTime(0.08, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.06);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + 0.07);
+      } catch (e) {}
+    }
+
+    function formatRemainingTime(ms) {
+      const totalSec = Math.max(0, Math.floor(ms / 1000));
+      const days = Math.floor(totalSec / 86400);
+      const hours = Math.floor((totalSec % 86400) / 3600);
+      const min = Math.floor((totalSec % 3600) / 60);
+      const sec = totalSec % 60;
+      if (days > 0) {
+        return `${days}g ${String(hours).padStart(2, '0')}s ${String(min).padStart(2, '0')}d`;
+      }
+      if (hours > 0) {
+        return `${String(hours).padStart(2, '0')}:${String(min).padStart(2, '0')}:${String(sec).padStart(2, '0')}`;
+      }
+      return `${String(min).padStart(2, '0')}:${String(sec).padStart(2, '0')}`;
+    }
+
+    function isCardOrder(order) {
+      const pt = String(order?.paymentType || '').toLowerCase();
+      return pt.includes('kredi') || pt.includes('kart');
+    }
+
+    function showOrderConfirmModal(orderNo, itemName, paymentLabel, price, isCard = false) {
+      const modal = document.getElementById('orderConfirmModal');
+      const details = document.getElementById('orderConfirmDetails');
+      const durationBox = document.getElementById('orderConfirmDurationText');
+      if (details) {
+        details.textContent = `Sipariş #${orderNo} — ${itemName} (${paymentLabel}: ${price}₺)`;
+      }
+      if (durationBox) {
+        if (isCard) {
+          durationBox.innerHTML = `
+            💳 <strong>Kredi Kartı / Dükkandan Teslim:</strong><br />
+            Dükkandan kredi kartı çekimi ve ürün teslim alma için <strong class="text-amber-800">4 gün</strong> süreniz vardır.<br />
+            4 gün içinde teslim alınmayan ürünler stoğa geri döner.
+          `;
+        } else {
+          durationBox.innerHTML = `
+            ⏳ <strong>Nakit / IBAN Ödeme Süresi:</strong><br />
+            Mezat kapandıktan sonra ödeme atmak için <strong class="text-amber-800">30 dakika</strong> süreniz vardır.<br />
+            30 dakika içinde ödeme onaylanmazsa ürün otomatik stoğa geri döner, <strong class="text-amber-800">sarı kart</strong> uyarısı alırsınız ve sonraki ihlalde <strong class="text-rose-700">kırmızı kart</strong> ile kullanımınız kısıtlanır.
+          `;
+        }
+      }
+      modal?.classList.remove('hidden');
+    }
+
+    function closeOrderConfirmModal() {
+      playClickSound();
+      document.getElementById('orderConfirmModal')?.classList.add('hidden');
+    }
+
+    // Ana ekrana ekle (iOS/Android) ve sekme ikonu için birebir turuncu-yeşil-kahve gradyanlı özel TEKNOLOCYA logosu oluşturur
+    function generateBrandIcons() {
+      try {
+        const size = 512;
+        const canvas = document.createElement('canvas');
+        canvas.width = size;
+        canvas.height = size;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+
+        // Baz arka plan
+        ctx.fillStyle = '#253322';
+        ctx.fillRect(0, 0, size, size);
+
+        // Sol üst: sıcak turuncu (#c2550d)
+        const tl = ctx.createRadialGradient(size * 0.1, size * 0.1, 0, size * 0.1, size * 0.1, size * 0.72);
+        tl.addColorStop(0, 'rgba(194, 85, 13, 1)');
+        tl.addColorStop(1, 'rgba(194, 85, 13, 0)');
+        ctx.fillStyle = tl;
+        ctx.fillRect(0, 0, size, size);
+
+        // Sağ üst: zümrüt yeşili (#0d6e47)
+        const tr = ctx.createRadialGradient(size * 0.92, size * 0.12, 0, size * 0.92, size * 0.12, size * 0.75);
+        tr.addColorStop(0, 'rgba(13, 110, 71, 1)');
+        tr.addColorStop(1, 'rgba(13, 110, 71, 0)');
+        ctx.fillStyle = tr;
+        ctx.fillRect(0, 0, size, size);
+
+        // Sol alt: zümrüt yeşili (#0d6e47)
+        const bl = ctx.createRadialGradient(size * 0.12, size * 0.92, 0, size * 0.12, size * 0.92, size * 0.75);
+        bl.addColorStop(0, 'rgba(13, 110, 71, 1)');
+        bl.addColorStop(1, 'rgba(13, 110, 71, 0)');
+        ctx.fillStyle = bl;
+        ctx.fillRect(0, 0, size, size);
+
+        // Sağ alt: koyu kahve (#4a2a14)
+        const br = ctx.createRadialGradient(size * 0.92, size * 0.92, 0, size * 0.92, size * 0.92, size * 0.75);
+        br.addColorStop(0, 'rgba(74, 42, 20, 1)');
+        br.addColorStop(1, 'rgba(74, 42, 20, 0)');
+        ctx.fillStyle = br;
+        ctx.fillRect(0, 0, size, size);
+
+        // SVG logo koordinatlarını (120x120) merkeze ölçekleyerek çiz
+        const pad = 74;
+        const drawSize = size - pad * 2;
+        const scale = drawSize / 120;
+        ctx.save();
+        ctx.translate(pad, pad);
+        ctx.scale(scale, scale);
+
+        // Beyaz eğik T gövdesi
+        ctx.fillStyle = '#FFFFFF';
+        ctx.beginPath();
+        ctx.moveTo(32, 22);
+        ctx.lineTo(106, 22);
+        ctx.lineTo(97, 39);
+        ctx.quadraticCurveTo(94, 43, 87, 43);
+        ctx.lineTo(68, 43);
+        ctx.lineTo(49, 92);
+        ctx.quadraticCurveTo(46, 98, 38, 98);
+        ctx.lineTo(22, 98);
+        ctx.lineTo(41, 43);
+        ctx.lineTo(22, 43);
+        ctx.quadraticCurveTo(15, 43, 18, 37);
+        ctx.lineTo(23, 28);
+        ctx.quadraticCurveTo(26, 22, 32, 22);
+        ctx.closePath();
+        ctx.fill();
+
+        // Yeşil vurgu parçası
+        ctx.fillStyle = '#22C55E';
+        ctx.beginPath();
+        ctx.moveTo(73, 72);
+        ctx.lineTo(91, 72);
+        ctx.quadraticCurveTo(95, 72, 93, 77);
+        ctx.lineTo(85, 93);
+        ctx.quadraticCurveTo(82, 98, 76, 98);
+        ctx.lineTo(62, 98);
+        ctx.quadraticCurveTo(58, 98, 60, 93);
+        ctx.lineTo(67, 77);
+        ctx.quadraticCurveTo(69, 72, 73, 72);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.restore();
+
+        const dataUrl = canvas.toDataURL('image/png');
+        const appleIcon = document.getElementById('appleTouchIcon');
+        const favicon = document.getElementById('faviconIcon');
+        if (appleIcon) appleIcon.setAttribute('href', dataUrl);
+        if (favicon) favicon.setAttribute('href', dataUrl);
+      } catch (e) {
+        console.warn('Brand icon generation error:', e);
+      }
+    }
+
+    let state = defaultState();
+    let session = null;
+    let draftMediaItems = [];
+    let unsubscribeState = null;
+    let adminViewingStore = false;
+    let productMediaRegistry = {};
+    let productSlideIndex = {};
+    let lightboxState = { items: [], index: 0, title: '' };
+    let lastFailedCustomerPhone = '';
+    let touchSwipeStart = { x: 0, y: 0, active: false };
+    let audioCtx = null;
+    let expiredAlertedOrders = new Set();
+
+    function parseTrDateToMs(dateStr) {
+      if (!dateStr || typeof dateStr !== 'string') return 0;
+      const m = dateStr.match(/(\d{1,2})\.(\d{1,2})\.(\d{4})\s+(\d{1,2}):(\d{2})(?::(\d{2}))?/);
+      if (!m) return 0;
+      const day = Number(m[1]);
+      const month = Number(m[2]) - 1;
+      const year = Number(m[3]);
+      const hour = Number(m[4]);
+      const min = Number(m[5]);
+      const sec = Number(m[6] || 0);
+      return new Date(year, month, day, hour, min, sec).getTime();
+    }
+
+    function getOrderExpiresAtMs(order) {
+      const cardOrder = isCardOrder(order);
+      if (cardOrder) {
+        if (order && Number(order.expiresAtMs) > 0) return Number(order.expiresAtMs);
+        const baseMs = Number(order?.createdAtMs) || parseTrDateToMs(order?.createdAt);
+        return baseMs > 0 ? baseMs + CARD_PICKUP_TIMEOUT_MS : 0;
+      }
+      const auctionEndMs = Number(state.auctionSchedule?.endMs || 0);
+      if (auctionEndMs > 0) return auctionEndMs + PAYMENT_TIMEOUT_MS;
+      if (order && Number(order.expiresAtMs) > 0) return Number(order.expiresAtMs);
+      if (order && Number(order.createdAtMs) > 0) return Number(order.createdAtMs) + PAYMENT_TIMEOUT_MS;
+      const parsed = parseTrDateToMs(order?.createdAt);
+      if (parsed > 0) return parsed + PAYMENT_TIMEOUT_MS;
+      return 0;
+    }
+
+    function playExpiredAlarmSound() {
+      try {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+        if (!audioCtx) audioCtx = new AudioContextClass();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const now = audioCtx.currentTime;
+        [0, 0.28, 0.56].forEach((offset) => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(880, now + offset);
+          gain.gain.setValueAtTime(0.22, now + offset);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + offset + 0.22);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now + offset);
+          osc.stop(now + offset + 0.23);
+        });
+      } catch (e) {}
+    }
+
+    function triggerExpiredOrderNotification(orderNo, customerCode, item) {
+      const msg = `#${orderNo} (${customerCode || 'Müşteri'}) — ${item || 'Ürün'} için ödeme/teslim süresi doldu!`;
+      playExpiredAlarmSound();
+      if (session?.role === 'admin') {
+        showToast('⏰ ' + msg);
+      }
+      if ('Notification' in window && Notification.permission === 'granted') {
+        try {
+          new Notification('⏰ Ödeme Süresi Doldu!', {
+            body: msg,
+            tag: 'expired_order_' + orderNo,
+            renotify: true
+          });
+        } catch (e) {}
+      }
+    }
+
+    function enableAdminAlerts() {
+      playClickSound();
+      if ('Notification' in window && Notification.permission !== 'granted') {
+        Notification.requestPermission().then((perm) => {
+          const btn = document.getElementById('enableAlertsBtn');
+          if (perm === 'granted') {
+            if (btn) btn.textContent = '✓ Bildirimler Aktif';
+            showToast('Sesli ve ekran bildirimleri aktif edildi!');
+          } else {
+            showToast('Bildirim izni verilmedi. Uygulama açıkken sesli uyarı çalışır.');
+          }
+        });
+      } else {
+        const btn = document.getElementById('enableAlertsBtn');
+        if (btn) btn.textContent = '✓ Bildirimler Aktif';
+        showToast('Sesli uyarı aktif!');
+      }
+    }
+
+    function listenRealtimeState() {
+      try {
+        if (unsubscribeState) unsubscribeState();
+        unsubscribeState = APP_DOC_REF.onSnapshot(
+          (doc) => {
+            if (doc.exists) {
+              state = { ...defaultState(), ...doc.data() };
+              renderAll();
+            }
+          },
+          (err) => {
+            console.warn('Firestore listener error:', err);
+          }
+        );
+      } catch (e) {}
+    }
+
+    function switchLoginTab(tab) {
+      playClickSound();
+      const custForm = document.getElementById('customerLoginForm');
+      const admForm = document.getElementById('adminLoginForm');
+      const tabCust = document.getElementById('tabCustomer');
+      const tabAdm = document.getElementById('tabAdmin');
+      const addrCard = document.getElementById('loginAddressCard');
+
+      if (tab === 'admin') {
+        custForm.classList.add('hidden');
+        admForm.classList.remove('hidden');
+        tabAdm.className = 'btn-tap py-2.5 text-sm font-bold rounded-lg bg-white text-amber-700 shadow-sm transition';
+        tabCust.className = 'btn-tap py-2.5 text-sm font-bold rounded-lg text-slate-600 transition';
+        addrCard.classList.add('hidden');
+      } else {
+        admForm.classList.add('hidden');
+        custForm.classList.remove('hidden');
+        tabCust.className = 'btn-tap py-2.5 text-sm font-bold rounded-lg bg-white text-emerald-700 shadow-sm transition';
+        tabAdm.className = 'btn-tap py-2.5 text-sm font-bold rounded-lg text-slate-600 transition';
+        addrCard.classList.remove('hidden');
+      }
+    }
+
+    function getOrCreateCustomerCode(phone) {
+      if (!state.customerCodes) state.customerCodes = {};
+      if (!state.customerCodes[phone]) {
+        const suffix = phone.slice(-4) || Math.floor(1000 + Math.random() * 9000);
+        state.customerCodes[phone] = 'MZT-' + suffix;
+      }
+      return state.customerCodes[phone];
+    }
+
+    function getCustomerCardStatus(phone) {
+      if (!phone || !state.customerCards) return 'none';
+      return state.customerCards[phone] || 'none';
+    }
+
+    function updatePinResetNotice(phone, message, alreadyRequested = false) {
+      const box = document.getElementById('pinResetNoticeBox');
+      const text = document.getElementById('pinResetNoticeText');
+      const btn = document.getElementById('requestPinResetBtn');
+      if (!box || !text || !btn) return;
+      lastFailedCustomerPhone = phone;
+      text.textContent = message;
+      btn.disabled = alreadyRequested;
+      btn.textContent = alreadyRequested
+        ? '✓ Sıfırlama İsteği Yöneticiye Gönderildi'
+        : '🔄 Yöneticiden PIN Sıfırlama İsteği Gönder';
+      box.classList.remove('hidden');
+    }
+
+    async function recordPinResetRequest(phone, showNotice = true) {
+      if (!Array.isArray(state.pinResetRequests)) state.pinResetRequests = [];
+      const code = getOrCreateCustomerCode(phone);
+      const existing = state.pinResetRequests.find(r => r.phone === phone && r.status === 'pending');
+
+      if (!existing) {
+        state.pinResetRequests.unshift({
+          id: 'pinreq_' + Date.now(),
+          phone,
+          customerCode: code,
+          status: 'pending',
+          createdAt: new Date().toLocaleString('tr-TR')
+        });
+        await saveState();
+      }
+
+      if (showNotice) {
+        updatePinResetNotice(
+          phone,
+          'Hatalı PIN! Yöneticiden şifrenizi sıfırlama uyarısı gönderildi.',
+          true
+        );
+        showToast('Yöneticiden şifrenizi sıfırlama uyarısı gönderildi.');
+      }
+    }
+
+    async function requestPinResetFromLogin() {
+      playClickSound();
+      const form = document.getElementById('customerLoginForm');
+      let phone = (form?.phone?.value || lastFailedCustomerPhone || '').replace(/\D+/g, '');
+      if (phone.startsWith('0')) phone = phone.replace(/^0+/, '');
+      if (phone.length !== 10 || !phone.startsWith('5')) {
+        showToast('Önce geçerli 10 haneli telefon numarasını girin.');
+        return;
+      }
+      await recordPinResetRequest(phone, true);
+    }
+
+    async function handleCustomerLogin(e) {
+      e.preventDefault();
+      playClickSound();
+      let phone = (e.target.phone.value || '').replace(/\D+/g, '');
+      if (phone.startsWith('0')) phone = phone.replace(/^0+/, '');
+      const pin = (e.target.pin.value || '').trim();
+      const remember = e.target.remember.checked;
+
+      if (phone.length !== 10 || !phone.startsWith('5') || pin.length !== 4) {
+        showToast('Lütfen başında 0 olmadan 10 haneli telefon (5XXXXXXXXX) ve 4 haneli PIN girin.');
+        return;
+      }
+
+      if (!state.pins) state.pins = {};
+      if (state.pins[phone] && state.pins[phone] !== pin) {
+        await recordPinResetRequest(phone, true);
+        return;
+      }
+      if (!state.pins[phone]) {
+        state.pins[phone] = pin;
+        getOrCreateCustomerCode(phone);
+        await saveState();
+      }
+
+      document.getElementById('pinResetNoticeBox')?.classList.add('hidden');
+      session = { role: 'customer', phone };
+      try {
+        sessionStorage.setItem(SESSION_KEY, JSON.stringify(session));
+        if (remember) {
+          localStorage.setItem(SESSION_KEY, JSON.stringify(session));
+        } else {
+          localStorage.removeItem(SESSION_KEY);
+        }
+      } catch (err) {}
+      enterApp();
+    }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      playClickSound();
+      const pass = e.target.password.value || '';
+      const remember = e.target.remember.checked;
+      if (pass !== ADMIN_PASS) {
+        showToast('Yönetici şifresi hatalı!');
+        return;
+      }
+      session = { role: 'admin', phone: 'Yönetici' };
+      adminViewingStore = false;
+      try {
+        sessionStorage.setItem(SESSION_KEY, JSON.stringify(session));
+        if (remember) {
+          localStorage.setItem(SESSION_KEY, JSON.stringify(session));
+        } else {
+          localStorage.removeItem(SESSION_KEY);
+        }
+      } catch (err) {}
+      enterApp();
+    }
+
+    function enterApp() {
+      document.getElementById('loginScreen').classList.add('hidden');
+      document.getElementById('appScreen').classList.remove('hidden');
+
+      const badge = document.getElementById('userBadge');
+      const toggleBtn = document.getElementById('toggleViewBtn');
+      const storeAddr = document.getElementById('storeAddressCard');
+
+      if (session?.role === 'admin') {
+        badge.textContent = 'Yönetici Paneli';
+        toggleBtn.classList.remove('hidden');
+        toggleBtn.textContent = adminViewingStore ? 'Panel' : 'Vitrin';
+        storeAddr.classList.add('hidden');
+      } else {
+        const code = getOrCreateCustomerCode(session?.phone || '');
+        badge.textContent = `Müşteri: ${session?.phone} · Kod: ${code}`;
+        toggleBtn.classList.add('hidden');
+        storeAddr.classList.remove('hidden');
+      }
+      renderAll();
+    }
+
+    function toggleAdminView() {
+      playClickSound();
+      if (session?.role !== 'admin') return;
+      adminViewingStore = !adminViewingStore;
+      document.getElementById('toggleViewBtn').textContent = adminViewingStore ? 'Panel' : 'Vitrin';
+      renderAll();
+    }
+
+    function logout() {
+      playClickSound();
+      session = null;
+      try {
+        localStorage.removeItem(SESSION_KEY);
+        sessionStorage.removeItem(SESSION_KEY);
+      } catch (e) {}
+      document.getElementById('appScreen').classList.add('hidden');
+      document.getElementById('loginScreen').classList.remove('hidden');
+    }
+
+    function handleMultiMediaSelect(e) {
+      const files = Array.from(e.target.files || []);
+      if (!files.length) return;
+      files.forEach(file => {
+        const isVideo = file.type.startsWith('video/');
+        const previewUrl = URL.createObjectURL(file);
+        draftMediaItems.push({ file, isVideo, previewUrl });
+      });
+      renderMediaPreview();
+    }
+
+    function removeDraftMedia(index) {
+      const item = draftMediaItems[index];
+      if (item?.previewUrl) URL.revokeObjectURL(item.previewUrl);
+      draftMediaItems.splice(index, 1);
+      renderMediaPreview();
+    }
+
+    function clearMediaDraft() {
+      draftMediaItems.forEach(i => { if (i.previewUrl) URL.revokeObjectURL(i.previewUrl); });
+      draftMediaItems = [];
+      const input = document.getElementById('multiMediaInput');
+      if (input) input.value = '';
+      renderMediaPreview();
+    }
+
+    function renderMediaPreview() {
+      const box = document.getElementById('mediaPreviewBox');
+      const count = document.getElementById('mediaPreviewCount');
+      const list = document.getElementById('mediaPreviewList');
+      if (!box || !count || !list) return;
+
+      if (!draftMediaItems.length) {
+        box.classList.add('hidden');
+        list.innerHTML = '';
+        count.textContent = '';
+        return;
+      }
+
+      const imgCount = draftMediaItems.filter(i => !i.isVideo).length;
+      const vidCount = draftMediaItems.filter(i => i.isVideo).length;
+      count.textContent = `Medya Önizleme (${imgCount} foto, ${vidCount} video)`;
+      box.classList.remove('hidden');
+
+      list.innerHTML = draftMediaItems.map((item, idx) => `
+        <div class="relative rounded-xl overflow-hidden bg-slate-900 aspect-square border border-slate-200">
+          ${item.isVideo
+            ? `<video src="${item.previewUrl}" class="w-full h-full object-cover" muted playsinline></video>`
+            : `<img src="${item.previewUrl}" alt="Önizleme" class="w-full h-full object-cover" />`
+          }
+          <span class="absolute top-1 left-1 text-[9px] font-extrabold px-1.5 py-0.5 rounded bg-black/75 text-white">
+            ${item.isVideo ? 'VİDEO·HD' : 'FOTO·HD'}
+          </span>
+          <button type="button" onclick="removeDraftMedia(${idx})" aria-label="Kaldır" class="absolute top-1 right-1 w-6 h-6 rounded-full bg-rose-600 text-white text-xs font-bold flex items-center justify-center shadow">
+            ×
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function compressImageIfNeeded(file, maxWidth = 1400, quality = 0.82) {
+      return new Promise((resolve) => {
+        if (!file || !file.type.startsWith('image/')) return resolve(file);
+        const img = new Image();
+        const url = URL.createObjectURL(file);
+        img.onload = () => {
+          URL.revokeObjectURL(url);
+          const scale = Math.min(1, maxWidth / Math.max(img.width, img.height));
+          const canvas = document.createElement('canvas');
+          canvas.width = Math.round(img.width * scale);
+          canvas.height = Math.round(img.height * scale);
+          const ctx = canvas.getContext('2d');
+          if (!ctx) return resolve(file);
+          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+          canvas.toBlob(
+            (blob) => {
+              if (!blob) return resolve(file);
+              resolve(new File([blob], file.name, { type: 'image/jpeg', lastModified: Date.now() }));
+            },
+            'image/jpeg',
+            quality
+          );
+        };
+        img.onerror = () => {
+          URL.revokeObjectURL(url);
+          resolve(file);
+        };
+        img.src = url;
+      });
+    }
+
+    function updateOrderCountdowns() {
+      const nodes = document.querySelectorAll('[data-expires-at]');
+      if (!nodes.length) return;
+      const now = Date.now();
+      nodes.forEach((el) => {
+        const exp = Number(el.getAttribute('data-expires-at') || 0);
+        const orderNo = el.getAttribute('data-order-no') || '';
+        const orderCode = el.getAttribute('data-order-code') || '';
+        const orderItem = el.getAttribute('data-order-item') || '';
+        if (!exp) return;
+        const diff = exp - now;
+        if (diff <= 0) {
+          el.textContent = '⏰ Süre Doldu (00:00)';
+          el.className = 'text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-rose-100 text-rose-700';
+          if (session?.role === 'admin' && orderNo && !expiredAlertedOrders.has(orderNo)) {
+            expiredAlertedOrders.add(orderNo);
+            triggerExpiredOrderNotification(orderNo, orderCode, orderItem);
+          }
+        } else {
+          el.textContent = `⏳ ${formatRemainingTime(diff)}`;
+          el.className = diff < 5 * 60 * 1000
+            ? 'text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-rose-100 text-rose-700'
+            : 'text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800';
+        }
+      });
+    }
+
+    async function uploadSingleToCloudinary(item) {
+      const resourceType = item.isVideo ? 'video' : 'image';
+      const fileToUpload = item.isVideo ? item.file : await compressImageIfNeeded(item.file);
+
+      const formData = new FormData();
+      formData.append('file', fileToUpload);
+      formData.append('upload_preset', CLOUDINARY_UPLOAD_PRESET);
+
+      const endpoint = `https://api.cloudinary.com/v1_1/${CLOUDINARY_CLOUD_NAME}/${resourceType}/upload`;
+      const response = await fetch(endpoint, { method: 'POST', body: formData });
+      if (!response.ok) throw new Error(`Cloudinary yükleme hatası (${response.status})`);
+
+      const data = await response.json();
+      if (!data.secure_url) throw new Error('Cloudinary secure_url dönmedi.');
+      return { isVideo: item.isVideo, url: data.secure_url };
+    }
+
+    async function uploadDraftMedia(productId) {
+      const results = await Promise.all(
+        draftMediaItems.map((item) => uploadSingleToCloudinary(item, productId))
+      );
+      return {
+        images: results.filter((r) => !r.isVideo).map((r) => r.url),
+        videos: results.filter((r) => r.isVideo).map((r) => r.url)
+      };
+    }
+
+    function slideMedia(productId, direction) {
+      playClickSound();
+      const entry = productMediaRegistry[productId];
+      if (!entry || !entry.items || !entry.items.length) return;
+      const total = entry.items.length;
+      const currentIdx = productSlideIndex[productId] || 0;
+      productSlideIndex[productId] = (currentIdx + direction + total) % total;
+      renderProductMediaBox(productId);
+    }
+
+    function renderProductMediaBox(productId) {
+      const box = document.getElementById(`media_box_${productId}`);
+      const entry = productMediaRegistry[productId];
+      if (!box || !entry || !entry.items || !entry.items.length) return;
+
+      const items = entry.items;
+      const total = items.length;
+      const idx = ((productSlideIndex[productId] || 0) % total + total) % total;
+      productSlideIndex[productId] = idx;
+      const current = items[idx];
+      const showArrows = total > 1;
+      const kindLabel = current.type === 'vid' ? 'VİDEO' : 'FOTO';
+      const imgCount = items.filter(x => x.type === 'img').length;
+      const vidCount = items.filter(x => x.type === 'vid').length;
+
+      box.innerHTML = `
+        <div class="relative">
+          ${showArrows ? `<button type="button" aria-label="Önceki" onclick="slideMedia('${productId}', -1)" class="media-nav-btn media-nav-prev">‹</button>` : ''}
+          <div class="media-slide w-full" ontouchstart="onMediaTouchStart(event)" ontouchend="onMediaTouchEnd(event, '${productId}')">
+            ${current.type === 'vid'
+              ? `<video src="${current.url}#t=0.1" controls preload="metadata" playsinline class="w-full h-full object-contain"></video>`
+              : `<img src="${current.url}" alt="${entry.title}" onclick="openMediaLightbox('${productId}', ${idx})" class="w-full h-full object-contain cursor-zoom-in" />`
+            }
+            <span class="absolute top-2 left-2 text-[10px] font-bold px-2 py-0.5 rounded bg-black/75 text-emerald-300">
+              ${kindLabel} ${idx + 1}/${total}
+            </span>
+            <button type="button" onclick="openMediaLightbox('${productId}', ${idx})" class="media-zoom-btn" aria-label="Tam Ekran Büyüt">
+              ⛶ Büyüt
+            </button>
+          </div>
+          ${showArrows ? `<button type="button" aria-label="Sonraki" onclick="slideMedia('${productId}', 1)" class="media-nav-btn media-nav-next">›</button>` : ''}
+          <div class="mt-1.5 flex items-center justify-between text-[11px] font-bold text-slate-600 px-1">
+            <span>${kindLabel} ${idx + 1}/${total}</span>
+            <span>${imgCount} Foto · ${vidCount} Video</span>
+          </div>
+        </div>
+      `;
+    }
+
+    function onMediaTouchStart(e) {
+      const t = e.touches && e.touches[0];
+      if (!t) return;
+      touchSwipeStart = { x: t.clientX, y: t.clientY, active: true };
+    }
+
+    function onMediaTouchEnd(e, productId) {
+      if (!touchSwipeStart.active) return;
+      const t = e.changedTouches && e.changedTouches[0];
+      touchSwipeStart.active = false;
+      if (!t) return;
+      const dx = t.clientX - touchSwipeStart.x;
+      const dy = t.clientY - touchSwipeStart.y;
+      if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.25) {
+        slideMedia(productId, dx < 0 ? 1 : -1);
+      }
+    }
+
+    function onLightboxTouchStart(e) {
+      const t = e.touches && e.touches[0];
+      if (!t) return;
+      touchSwipeStart = { x: t.clientX, y: t.clientY, active: true };
+    }
+
+    function onLightboxTouchEnd(e) {
+      if (!touchSwipeStart.active) return;
+      const t = e.changedTouches && e.changedTouches[0];
+      touchSwipeStart.active = false;
+      if (!t) return;
+      const dx = t.clientX - touchSwipeStart.x;
+      const dy = t.clientY - touchSwipeStart.y;
+      if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.25) {
+        stepLightbox(dx < 0 ? 1 : -1);
+      }
+    }
+
+    function openMediaLightbox(productId, index = 0) {
+      playClickSound();
+      const entry = productMediaRegistry[productId];
+      if (!entry || !entry.items || !entry.items.length) return;
+      lightboxState = {
+        items: entry.items,
+        index: Math.max(0, Math.min(index, entry.items.length - 1)),
+        title: entry.title || 'Medya'
+      };
+      renderLightbox();
+      document.getElementById('mediaLightbox')?.classList.remove('hidden');
+    }
+
+    function closeMediaLightbox() {
+      playClickSound();
+      const modal = document.getElementById('mediaLightbox');
+      const stage = document.getElementById('lightboxStage');
+      if (stage) {
+        stage.querySelectorAll('video').forEach(v => v.pause());
+        stage.innerHTML = '';
+      }
+      modal?.classList.add('hidden');
+    }
+
+    function stepLightbox(direction) {
+      playClickSound();
+      const total = lightboxState.items.length;
+      if (!total) return;
+      lightboxState.index = (lightboxState.index + direction + total) % total;
+      renderLightbox();
+    }
+
+    function renderLightbox() {
+      const { items, index, title } = lightboxState;
+      const current = items[index];
+      if (!current) return;
+
+      const counter = document.getElementById('lightboxCounter');
+      const stage = document.getElementById('lightboxStage');
+      const prevBtn = document.getElementById('lightboxPrevBtn');
+      const nextBtn = document.getElementById('lightboxNextBtn');
+
+      const kindLabel = current.type === 'vid' ? 'VİDEO' : 'FOTO';
+      if (counter) counter.textContent = `${title} · ${kindLabel} ${index + 1} / ${items.length}`;
+      if (prevBtn) prevBtn.classList.toggle('hidden', items.length <= 1);
+      if (nextBtn) nextBtn.classList.toggle('hidden', items.length <= 1);
+
+      if (stage) {
+        stage.innerHTML = current.type === 'vid'
+          ? `<video src="${current.url}" controls autoplay playsinline ontouchstart="onLightboxTouchStart(event)" ontouchend="onLightboxTouchEnd(event)" class="max-w-full max-h-[80vh] w-auto h-auto rounded-xl object-contain"></video>`
+          : `<img src="${current.url}" alt="${title}" ontouchstart="onLightboxTouchStart(event)" ontouchend="onLightboxTouchEnd(event)" class="max-w-full max-h-[80vh] w-auto h-auto rounded-xl object-contain" />`;
+      }
+    }
+
+    async function handleAddProduct(e) {
+      e.preventDefault();
+      playClickSound();
+      if (session?.role !== 'admin') return;
+
+      const btn = document.getElementById('addProductBtn');
+      const formData = new FormData(e.target);
+      const name = (formData.get('name') || '').trim();
+      const cashPrice = Number(formData.get('cashPrice') || 0);
+      const cardPrice = Number(formData.get('cardPrice') || cashPrice);
+      const stock = Math.max(1, Number(formData.get('stock') || 1));
+      const description = (formData.get('description') || '').trim();
+
+      if (!name || cashPrice <= 0) {
+        showToast('Lütfen ürün adı ve geçerli fiyat girin.');
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'Buluta Yükleniyor...';
+
+      const productId = 'prod_' + Date.now();
+      let uploaded = { images: [], videos: [] };
+
+      try {
+        if (draftMediaItems.length) uploaded = await uploadDraftMedia(productId);
+      } catch (err) {
+        console.warn('Upload error:', err);
+        showToast('Medya Cloudinary bulutuna yüklenemedi. Lütfen tekrar deneyin.');
+        btn.disabled = false;
+        btn.textContent = 'Ürünü Yayına Al';
+        return;
+      }
+
+      state.products.unshift({
+        id: productId,
+        name,
+        price: cashPrice,
+        cashPrice,
+        cardPrice,
+        stock,
+        description,
+        images: uploaded.images,
+        videos: uploaded.videos
+      });
+
+      const ok = await saveState();
+      if (!ok) {
+        state.products.shift();
+      } else {
+        e.target.reset();
+        clearMediaDraft();
+        showToast('Ürün buluta yüklendi ve canlı yayına alındı.');
+      }
+
+      btn.disabled = false;
+      btn.textContent = 'Ürünü Yayına Al';
+      renderAll();
+    }
+
+    async function deleteProduct(productId) {
+      playClickSound();
+      state.products = state.products.filter(p => p.id !== productId);
+      await saveState();
+      renderAll();
+      showToast('Ürün yayından kaldırıldı.');
+    }
+
+    async function adjustProductStock(productId, delta) {
+      playClickSound();
+      if (session?.role !== 'admin') return;
+      const prod = state.products.find(p => p.id === productId);
+      if (!prod) return;
+
+      const currentStock = Number(prod.stock || 0);
+      const nextStock = Math.max(0, currentStock + Number(delta));
+      if (nextStock === currentStock) {
+        showToast(delta < 0 ? 'Stok zaten 0.' : 'Stok değişmedi.');
+        return;
+      }
+
+      prod.stock = nextStock;
+      const ok = await saveState();
+      if (!ok) {
+        prod.stock = currentStock;
+        return;
+      }
+      renderAll();
+      showToast(`${prod.name} stoğu ${nextStock} olarak güncellendi.`);
+    }
+
+    async function approvePinReset(requestId) {
+      playClickSound();
+      if (session?.role !== 'admin' || !Array.isArray(state.pinResetRequests)) return;
+      const req = state.pinResetRequests.find(r => r.id === requestId);
+      if (!req) return;
+
+      if (state.pins && Object.prototype.hasOwnProperty.call(state.pins, req.phone)) {
+        delete state.pins[req.phone];
+      }
+      req.status = 'reset';
+      req.resetAt = new Date().toLocaleString('tr-TR');
+
+      const ok = await saveState();
+      if (ok) {
+        renderAll();
+        showToast(`${req.phone} numarasının PIN'i sıfırlandı.`);
+      }
+    }
+
+    async function dismissPinReset(requestId) {
+      playClickSound();
+      if (session?.role !== 'admin' || !Array.isArray(state.pinResetRequests)) return;
+      state.pinResetRequests = state.pinResetRequests.filter(r => r.id !== requestId);
+      const ok = await saveState();
+      if (ok) {
+        renderAll();
+        showToast('PIN sıfırlama isteği kaldırıldı.');
+      }
+    }
+
+    async function approveOrderPayment(orderNo) {
+      playClickSound();
+      if (session?.role !== 'admin') return;
+      const order = state.orders.find(o => o.orderNo === orderNo);
+      if (!order) return;
+      order.status = 'paid';
+      order.paidAt = new Date().toLocaleString('tr-TR');
+      const ok = await saveState();
+      if (ok) {
+        renderAll();
+        showToast(`#${orderNo} ödemesi onaylandı!`);
+      }
+    }
+
+    async function markOrderUnpaidAndCard(orderNo, cardType = 'auto') {
+      playClickSound();
+      if (session?.role !== 'admin') return;
+      const order = state.orders.find(o => o.orderNo === orderNo);
+      if (!order || order.status === 'paid' || order.status === 'unpaid') return;
+
+      order.status = 'unpaid';
+      order.unpaidAt = new Date().toLocaleString('tr-TR');
+
+      if (order.productId) {
+        const prod = state.products.find(p => p.id === order.productId);
+        if (prod) prod.stock = Number(prod.stock || 0) + 1;
+      }
+
+      if (!state.customerCards) state.customerCards = {};
+      let assignedCard = cardType;
+      if (order.phone && order.phone !== 'Yönetici') {
+        const currentCard = state.customerCards[order.phone] || 'none';
+        if (cardType === 'auto') assignedCard = currentCard === 'yellow' ? 'red' : 'yellow';
+        state.customerCards[order.phone] = assignedCard;
+      }
+      order.cardAssigned = assignedCard;
+
+      const ok = await saveState();
+      if (ok) {
+        renderAll();
+        const cardLabel = assignedCard === 'red' ? 'Kırmızı Kart' : 'Sarı Kart';
+        showToast(`#${orderNo} ödenmedi olarak işaretlendi. Ürün stoğa döndü, ${cardLabel} verildi.`);
+      }
+    }
+
+    async function addToCart(productId, paymentType = 'cash') {
+      playClickSound();
+      if (session?.role === 'admin') {
+        showToast('Yönetici görünümünde alım butonları pasiftir.');
+        return;
+      }
+      const customerCard = getCustomerCardStatus(session?.phone);
+      if (customerCard === 'red') {
+        showToast('Kırmızı kart nedeniyle alım yetkiniz kısıtlanmıştır. Lütfen yönetici ile iletişime geçin.');
+        return;
+      }
+
+      const prod = state.products.find(p => p.id === productId);
+      if (!prod || prod.stock <= 0) {
+        showToast('Ürün stokta kalmadı.');
+        return;
+      }
+
+      const auctionPhase = getAuctionPhase();
+      if (auctionPhase === 'before') {
+        showToast('Mezat henüz başlamadı. Lütfen başlangıç saatini bekleyin.');
+        return;
+      }
+      if (auctionPhase === 'ended') {
+        showToast('Mezat sona erdi. Yeni alım yapılamaz.');
+        return;
+      }
+
+      const isCard = paymentType === 'card';
+      const selectedPrice = isCard ? (prod.cardPrice || prod.price) : (prod.cashPrice || prod.price);
+      const paymentLabel = isCard ? '💳 Kredi Kartı' : '💵 Nakit/IBAN';
+      prod.stock -= 1;
+
+      const orderNo = state.nextOrderNum++;
+      const orderCode = session?.role === 'customer' ? getOrCreateCustomerCode(session.phone) : 'ADMIN';
+      const createdAtMs = Date.now();
+      const auctionEndMs = Number(state.auctionSchedule?.endMs || 0);
+      const expiresAtMs = isCard
+        ? createdAtMs + CARD_PICKUP_TIMEOUT_MS
+        : (auctionEndMs > 0 ? auctionEndMs + PAYMENT_TIMEOUT_MS : createdAtMs + PAYMENT_TIMEOUT_MS);
+
+      state.orders.unshift({
+        orderNo,
+        productId: prod.id,
+        phone: session?.phone || 'Yönetici',
+        customerCode: orderCode,
+        item: prod.name,
+        price: selectedPrice,
+        paymentType: paymentLabel,
+        status: 'pending',
+        createdAt: new Date(createdAtMs).toLocaleString('tr-TR'),
+        createdAtMs,
+        expiresAtMs
+      });
+
+      await saveState();
+      renderAll();
+      showOrderConfirmModal(orderNo, prod.name, paymentLabel, selectedPrice, isCard);
+      showToast(
+        isCard
+          ? `Sipariş #${orderNo} alındı! Dükkandan teslim için 4 gün süreniz var.`
+          : `Sipariş #${orderNo} alındı! Mezat bitiminde 30 dk ödeme süreniz var.`
+      );
+    }
+
+    function renderCustomerSummary() {
+      const card = document.getElementById('customerSummaryCard');
+      if (!card) return;
+      if (session?.role !== 'customer') {
+        card.classList.add('hidden');
+        return;
+      }
+
+      const myOrders = (state.orders || []).filter(o => o.phone === session.phone && o.status !== 'unpaid');
+      if (!myOrders.length) {
+        card.classList.add('hidden');
+        return;
+      }
+
+      let cashTotal = 0;
+      let cashCount = 0;
+      let cardTotal = 0;
+      let cardCount = 0;
+
+      myOrders.forEach(o => {
+        const price = Number(o.price || 0);
+        if (isCardOrder(o)) {
+          cardTotal += price;
+          cardCount += 1;
+        } else {
+          cashTotal += price;
+          cashCount += 1;
+        }
+      });
+
+      const grandTotal = cashTotal + cardTotal;
+
+      card.classList.remove('hidden');
+      card.innerHTML = `
+        <div class="flex items-center justify-between gap-2">
+          <h3 class="text-sm sm:text-base font-extrabold text-slate-900">🧾 Sepet & Toplam Tutar Özetiniz</h3>
+          <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800">${myOrders.length} Ürün</span>
+        </div>
+
+        <div class="space-y-1.5 max-h-48 overflow-y-auto pr-1">
+          ${myOrders.map(o => `
+            <div class="flex items-center justify-between gap-2 text-xs p-2 rounded-xl bg-slate-50 border border-slate-100">
+              <div class="min-w-0 truncate">
+                <span class="font-bold text-slate-800">${o.item}</span>
+                <span class="text-[10px] text-slate-500"> · ${isCardOrder(o) ? '💳 Kart' : '💵 Nakit/IBAN'}</span>
+              </div>
+              <span class="font-extrabold text-slate-900 shrink-0">${o.price}₺</span>
+            </div>
+          `).join('')}
+        </div>
+
+        <div class="grid grid-cols-2 gap-2 pt-1 text-xs">
+          <div class="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200">
+            <div class="text-emerald-800 font-bold">💵 Nakit / IBAN (${cashCount})</div>
+            <div class="text-base font-extrabold text-emerald-900">${cashTotal}₺</div>
+            <div class="text-[10px] text-emerald-700 mt-0.5">Mezat bitiminden sonra 30 dk</div>
+          </div>
+          <div class="p-2.5 rounded-xl bg-amber-50 border border-amber-200">
+            <div class="text-amber-800 font-bold">💳 Kredi Kartı (${cardCount})</div>
+            <div class="text-base font-extrabold text-amber-900">${cardTotal}₺</div>
+            <div class="text-[10px] text-amber-700 mt-0.5">Dükkandan teslim: 4 gün</div>
+          </div>
+        </div>
+
+        <div class="p-3 rounded-xl bg-slate-900 text-white flex items-center justify-between">
+          <span class="text-xs sm:text-sm font-bold">GENEL TOPLAM</span>
+          <span class="text-lg sm:text-xl font-black text-emerald-400">${grandTotal}₺</span>
+        </div>
+      `;
+    }
+
+    function renderAll() {
+      const isAdmin = session?.role === 'admin';
+      const showAdminPanel = isAdmin && !adminViewingStore;
+      document.getElementById('adminPanel').classList.toggle('hidden', !showAdminPanel);
+      document.getElementById('storePanel').classList.toggle('hidden', showAdminPanel);
+
+      const cardBanner = document.getElementById('customerCardBanner');
+      if (cardBanner) {
+        const myCard = !isAdmin ? getCustomerCardStatus(session?.phone) : 'none';
+        if (myCard === 'red') {
+          cardBanner.className = 'rounded-2xl p-3.5 text-xs sm:text-sm font-bold shadow bg-rose-100 border border-rose-300 text-rose-900';
+          cardBanner.textContent = '🟥 Kırmızı Kart: Ödeme ihlali nedeniyle alım yetkiniz kısıtlanmıştır. Lütfen yönetici ile iletişime geçin.';
+          cardBanner.classList.remove('hidden');
+        } else if (myCard === 'yellow') {
+          cardBanner.className = 'rounded-2xl p-3.5 text-xs sm:text-sm font-bold shadow bg-amber-100 border border-amber-300 text-amber-900';
+          cardBanner.textContent = '🟨 Sarı Kart Uyarısı: Önceki siparişiniz zamanında ödenmedi. Bir sonraki ihlalde kırmızı kart uygulanacaktır.';
+          cardBanner.classList.remove('hidden');
+        } else {
+          cardBanner.classList.add('hidden');
+        }
+      }
+
+      const auctionPhase = getAuctionPhase();
+      const sched = state.auctionSchedule || {};
+      const startInput = document.getElementById('auctionStartInput');
+      const endInput = document.getElementById('auctionEndInput');
+      const adminSchedBadge = document.getElementById('adminAuctionStatusBadge');
+      const auctionBanner = document.getElementById('auctionStatusBanner');
+
+      if (startInput && document.activeElement !== startInput) startInput.value = toDatetimeLocalValue(sched.startMs);
+      if (endInput && document.activeElement !== endInput) endInput.value = toDatetimeLocalValue(sched.endMs);
+      if (adminSchedBadge) {
+        if (auctionPhase === 'before') {
+          adminSchedBadge.textContent = '⏳ Başlamadı';
+          adminSchedBadge.className = 'text-[11px] font-bold px-2.5 py-1 rounded-full bg-amber-100 text-amber-800';
+        } else if (auctionPhase === 'ended') {
+          adminSchedBadge.textContent = '⛔ Sona Erdi';
+          adminSchedBadge.className = 'text-[11px] font-bold px-2.5 py-1 rounded-full bg-rose-100 text-rose-700';
+        } else if (sched.endMs > 0) {
+          adminSchedBadge.textContent = '🟢 Mezat Yayında';
+          adminSchedBadge.className = 'text-[11px] font-bold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800';
+        } else {
+          adminSchedBadge.textContent = 'Süresiz Açık';
+          adminSchedBadge.className = 'text-[11px] font-bold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700';
+        }
+      }
+      if (auctionBanner) {
+        if (auctionPhase === 'before') {
+          const startStr = new Date(Number(sched.startMs)).toLocaleString('tr-TR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+          auctionBanner.className = 'rounded-2xl p-3.5 text-xs sm:text-sm font-bold shadow text-center bg-amber-100 border border-amber-300 text-amber-900';
+          auctionBanner.textContent = `⏳ Mezat henüz başlamadı. Açılış: ${startStr} — Başladığında sistem otomatik açılacaktır.`;
+          auctionBanner.classList.remove('hidden');
+        } else if (auctionPhase === 'ended') {
+          const payEndStr = new Date(Number(sched.endMs) + PAYMENT_TIMEOUT_MS).toLocaleString('tr-TR', { hour: '2-digit', minute: '2-digit' });
+          auctionBanner.className = 'rounded-2xl p-3.5 text-xs sm:text-sm font-bold shadow text-center bg-rose-100 border border-rose-300 text-rose-900';
+          auctionBanner.textContent = `⛔ Mezat sona erdi. Nakit/IBAN son ödeme saati: ${payEndStr} · Kredi kartı dükkandan teslim: 4 gün.`;
+          auctionBanner.classList.remove('hidden');
+        } else if (sched.endMs > 0) {
+          const endStr = new Date(Number(sched.endMs)).toLocaleString('tr-TR', { hour: '2-digit', minute: '2-digit' });
+          auctionBanner.className = 'rounded-2xl p-3.5 text-xs sm:text-sm font-bold shadow text-center bg-emerald-100 border border-emerald-300 text-emerald-900';
+          auctionBanner.textContent = `🟢 Mezat Aktif! Bitiş: ${endStr} (Nakit/IBAN: bitimden 30 dk · Kredi Kartı: 4 gün dükkandan teslim)`;
+          auctionBanner.classList.remove('hidden');
+        } else {
+          auctionBanner.classList.add('hidden');
+        }
+      }
+
+      document.getElementById('totalOrderBadge').textContent = `Toplam Sipariş: ${state.orders.length}`;
+
+      const grid = document.getElementById('productGrid');
+      productMediaRegistry = {};
+      if (!state.products.length) {
+        grid.innerHTML = `<div class="bg-white/90 rounded-2xl p-6 text-center text-sm text-slate-600 shadow">Şu an yayında ürün bulunmuyor. Canlı mezat başladığında ürünler burada görünecek.</div>`;
+      } else {
+        grid.innerHTML = state.products.map(p => {
+          const allMedia = [
+            ...(p.images || []).map(url => ({ type: 'img', url })),
+            ...(p.videos || []).map(url => ({ type: 'vid', url }))
+          ];
+          productMediaRegistry[p.id] = { title: p.name, items: allMedia };
+          const mediaHtml = allMedia.length ? `<div id="media_box_${p.id}"></div>` : '';
+          const cashP = p.cashPrice || p.price || 0;
+          const cardP = p.cardPrice || p.price || 0;
+          const isRestricted = !isAdmin && getCustomerCardStatus(session?.phone) === 'red';
+          const isClosedBySchedule = !isAdmin && auctionPhase !== 'live';
+          const isBtnDisabled = isAdmin || p.stock <= 0 || isRestricted || isClosedBySchedule;
+          return `
+            <article class="bg-white rounded-2xl shadow-lg p-4 space-y-3">
+              ${mediaHtml}
+              <div class="flex items-start justify-between gap-2">
+                <h3 class="text-base font-extrabold text-slate-900">${p.name}</h3>
+                <span class="text-xs font-bold px-2.5 py-1 rounded-full ${p.stock > 0 ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-700'}">
+                  ${p.stock > 0 ? `Stok: ${p.stock}` : 'Tükendi'}
+                </span>
+              </div>
+              ${p.description ? `<p class="text-xs text-slate-600 leading-relaxed">${p.description}</p>` : ''}
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+                <button ${isBtnDisabled ? 'disabled' : ''} onclick="addToCart('${p.id}', 'cash')" class="btn-tap py-2.5 px-3 rounded-xl bg-emerald-700 ${isAdmin ? 'cursor-default opacity-80' : 'hover:bg-emerald-800 disabled:opacity-40'} text-white font-bold text-xs shadow">
+                  💵 NAKİT/IBAN: ${cashP}₺ · Al
+                </button>
+                <button ${isBtnDisabled ? 'disabled' : ''} onclick="addToCart('${p.id}', 'card')" class="btn-tap py-2.5 px-3 rounded-xl bg-amber-600 ${isAdmin ? 'cursor-default opacity-80' : 'hover:bg-amber-700 disabled:opacity-40'} text-white font-bold text-xs shadow">
+                  💳 KREDİ KARTI: ${cardP}₺ · Al
+                </button>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        state.products.forEach(p => {
+          if (productMediaRegistry[p.id]?.items?.length) renderProductMediaBox(p.id);
+        });
+      }
+
+      renderCustomerSummary();
+
+      const pinReqList = document.getElementById('adminPinResetList');
+      const pinBadge = document.getElementById('pinResetCountBadge');
+      const requests = Array.isArray(state.pinResetRequests) ? state.pinResetRequests : [];
+      const pendingCount = requests.filter(r => r.status === 'pending').length;
+      if (pinBadge) pinBadge.textContent = String(pendingCount);
+      if (pinReqList) {
+        if (!requests.length) {
+          pinReqList.innerHTML = `<p class="text-xs text-slate-500">Henüz PIN sıfırlama isteği yok.</p>`;
+        } else {
+          pinReqList.innerHTML = requests.map(r => `
+            <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl ${r.status === 'pending' ? 'bg-amber-50 border border-amber-200' : 'bg-slate-50 border border-slate-100'}">
+              <div class="min-w-0">
+                <div class="text-sm font-bold text-slate-900 truncate">${r.phone} <span class="text-xs font-semibold text-slate-500">(${r.customerCode || ''})</span></div>
+                <div class="text-[11px] text-slate-600">
+                  ${r.status === 'pending' ? '⚠️ Hatalı PIN / Sıfırlama İstendi' : `✓ Sıfırlandı (${r.resetAt || ''})`} · ${r.createdAt}
+                </div>
+              </div>
+              <div class="flex items-center gap-1.5 shrink-0">
+                ${r.status === 'pending'
+                  ? `<button type="button" onclick="approvePinReset('${r.id}')" class="btn-tap px-2.5 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold">Şifreyi Sıfırla</button>`
+                  : ''
+                }
+                <button type="button" onclick="dismissPinReset('${r.id}')" class="btn-tap px-2 py-1.5 rounded-lg bg-slate-200 text-slate-700 text-xs font-bold">Sil</button>
+              </div>
+            </div>
+          `).join('');
+        }
+      }
+
+      const admList = document.getElementById('adminProductList');
+      if (!state.products.length) {
+        admList.innerHTML = `<p class="text-xs text-slate-500">Henüz ürün eklenmedi.</p>`;
+      } else {
+        admList.innerHTML = state.products.map(p => `
+          <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="min-w-0">
+              <div class="text-sm font-bold text-slate-900 truncate">${p.name}</div>
+              <div class="text-[11px] text-slate-600">💵 ${p.cashPrice || p.price}₺ · 💳 ${p.cardPrice || p.price}₺ · Stok: ${p.stock}</div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="adjustProductStock('${p.id}', -1)" ${p.stock <= 0 ? 'disabled' : ''} aria-label="Stok düşür" class="btn-tap w-8 h-8 rounded-lg bg-amber-100 text-amber-800 text-sm font-extrabold disabled:opacity-40">-</button>
+              <button type="button" onclick="adjustProductStock('${p.id}', 1)" aria-label="Stok artır" class="btn-tap w-8 h-8 rounded-lg bg-emerald-100 text-emerald-800 text-sm font-extrabold">+</button>
+              <button type="button" onclick="deleteProduct('${p.id}')" class="btn-tap px-2.5 py-1.5 rounded-lg bg-rose-100 text-rose-700 text-xs font-bold">Sil</button>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      const ordList = document.getElementById('adminOrderList');
+      if (!state.orders.length) {
+        ordList.innerHTML = `<p class="text-xs text-slate-500">Henüz sipariş yok.</p>`;
+      } else {
+        ordList.innerHTML = state.orders.map(o => {
+          const status = o.status || 'pending';
+          const isPending = status === 'pending';
+          const isPaid = status === 'paid';
+          const expiresAt = getOrderExpiresAtMs(o);
+          const cardClass = isPaid
+            ? 'bg-emerald-50 border-emerald-200'
+            : status === 'unpaid'
+              ? 'bg-rose-50 border-rose-200'
+              : 'bg-amber-50/70 border-amber-200';
+          const statusBadge = isPaid
+            ? `<span class="text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-200 text-emerald-900">✓ Ödeme Onaylandı</span>`
+            : status === 'unpaid'
+              ? `<span class="text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-rose-200 text-rose-900">✕ Ödenmedi (${o.cardAssigned === 'red' ? 'Kırmızı Kart' : 'Sarı Kart'})</span>`
+              : `<span data-expires-at="${expiresAt}" data-order-no="${o.orderNo}" data-order-code="${o.customerCode || ''}" data-order-item="${(o.item || '').replace(/"/g, '&quot;')}" class="text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">⏳ --:--</span>`;
+
+          return `
+            <div class="p-3 rounded-xl border text-xs space-y-2 ${cardClass}">
+              <div class="flex flex-wrap items-center justify-between gap-1.5">
+                <div class="font-bold text-slate-900">#${o.orderNo} — ${o.item} (${o.price}₺)</div>
+                ${statusBadge}
+              </div>
+              <div class="text-slate-600">${o.phone} (${o.customerCode}) · ${o.paymentType || ''} · ${o.createdAt}</div>
+              ${isPending ? `
+                <div class="flex flex-wrap items-center gap-1.5 pt-1">
+                  <button type="button" onclick="approveOrderPayment(${o.orderNo})" class="btn-tap flex-1 py-1.5 px-2.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-[11px]">
+                    ✓ Ödeme Geldi (Onayla)
+                  </button>
+                  <button type="button" onclick="markOrderUnpaidAndCard(${o.orderNo}, 'yellow')" class="btn-tap py-1.5 px-2.5 rounded-lg bg-amber-500 hover:bg-amber-600 text-white font-bold text-[11px]">
+                    Sarı Kart + Stoğa Al
+                  </button>
+                  <button type="button" onclick="markOrderUnpaidAndCard(${o.orderNo}, 'red')" class="btn-tap py-1.5 px-2.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white font-bold text-[11px]">
+                    Kırmızı Kart
+                  </button>
+                </div>
+              ` : ''}
+            </div>
+          `;
+        }).join('');
+        updateOrderCountdowns();
+      }
+    }
+
+    function initPullToRefresh() {
+      const indicator = document.getElementById('ptrIndicator');
+      const ptrText = document.getElementById('ptrText');
+      if (!indicator || !ptrText) return;
+
+      let startY = 0;
+      let pulling = false;
+      let isRefreshing = false;
+      const THRESHOLD = 70;
+
+      window.addEventListener('touchstart', (e) => {
+        if (isRefreshing) return;
+        const modalOpen = !document.getElementById('mediaLightbox')?.classList.contains('hidden');
+        if (modalOpen) return;
+        if (window.scrollY <= 0 && e.touches.length === 1) {
+          startY = e.touches[0].clientY;
+          pulling = true;
+        }
+      }, { passive: true });
+
+      window.addEventListener('touchmove', (e) => {
+        if (!pulling || isRefreshing) return;
+        const currentY = e.touches[0].clientY;
+        const dy = currentY - startY;
+        if (dy > 10 && window.scrollY <= 0) {
+          const pullDist = Math.min(dy * 0.5, 95);
+          indicator.classList.add('visible');
+          indicator.style.transform = `translateX(-50%) translateY(${pullDist - 20}px)`;
+          if (dy >= THRESHOLD) {
+            ptrText.textContent = 'Yenilemek için bırakın';
+          } else {
+            ptrText.textContent = 'Yenilemek için aşağı çekin';
+          }
+        }
+      }, { passive: true });
+
+      window.addEventListener('touchend', async (e) => {
+        if (!pulling || isRefreshing) return;
+        pulling = false;
+        const endY = e.changedTouches[0]?.clientY || startY;
+        const dy = endY - startY;
+
+        if (dy >= THRESHOLD && window.scrollY <= 0) {
+          isRefreshing = true;
+          indicator.classList.add('visible', 'refreshing');
+          indicator.style.transform = 'translateX(-50%) translateY(16px)';
+          ptrText.textContent = 'Yenileniyor...';
+          try {
+            state = await loadState();
+            renderAll();
+            showToast('Sayfa yenilendi!');
+          } catch (err) {
+            console.warn('Refresh error:', err);
+          }
+          setTimeout(() => {
+            indicator.classList.remove('visible', 'refreshing');
+            indicator.style.transform = 'translateX(-50%) translateY(-80px)';
+            isRefreshing = false;
+          }, 450);
+        } else {
+          indicator.classList.remove('visible');
+          indicator.style.transform = 'translateX(-50%) translateY(-80px)';
+        }
+      }, { passive: true });
+    }
+
+    window.addEventListener('DOMContentLoaded', async () => {
+      generateBrandIcons();
+      initPullToRefresh();
+      state = await loadState();
+      listenRealtimeState();
+      setInterval(updateOrderCountdowns, 1000);
+      try {
+        const saved = localStorage.getItem(SESSION_KEY) || sessionStorage.getItem(SESSION_KEY);
+        if (saved) {
+          session = JSON.parse(saved);
+          enterApp();
+        }
+      } catch (e) {}
+    });
+  </script>
+</body>
+</html>
